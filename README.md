@@ -8,7 +8,7 @@ A full-stack movie ticket booking application that allows users to browse movies
 
 [Movie Ticket Booking Platform](https://movie-ticket-booking-front-end.vercel.app/)
 
---- 
+--- me know if you are 
 
 ## 📌 Overview
 
@@ -25,7 +25,6 @@ Users can:
 - Save favorite movies
 
 Admins can:
-
 - Add new shows
 - Manage movie screenings
 - View all bookings

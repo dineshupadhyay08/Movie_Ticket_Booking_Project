@@ -31,7 +31,7 @@ Admins can:
 - Monitor platform activity through dashboard analytics
 
 ---
-hs
+h
 ## ✨ Features
 
 ### 👤 User Features

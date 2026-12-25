@@ -30,7 +30,7 @@ Admins can:
 - View all bookings
 - Monitor platform activity through dashboard analytics
 
---- me
+---
 
 ## ✨ Features
 
